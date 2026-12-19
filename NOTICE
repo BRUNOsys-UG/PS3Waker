@@ -1,0 +1,22 @@
+PS3Waker — BRUNOsys
+Original project concept and development: Benedikt Hübschen (BRUNOsys).
+Derived from the GPL-3.0-only SwitchWaker and WiiWaker projects:
+https://github.com/BRUNOsys-UG/SwitchWaker
+https://github.com/BRUNOsys-UG/WiiWaker
+Inherited networking, portal, Bluetooth framing/SDP helpers and release tools
+were adapted for PS3Waker. The BD remote state machine and reports are
+independently constructed from documented protocol fields; no Sony firmware,
+original proprietary report descriptor or external BT host stack is bundled.
+
+References:
+- Linux hid-ps3remote, report field lengths and joypad bitmap (GPL-2.0-or-later,
+  David Dillow et al.): https://android.googlesource.com/kernel/common/+/7e92daaefa68e5ef1e1732e45231e73adbb724e7/drivers/hid/hid-ps3remote.c
+- BD remote identification: https://playstationdev.wiki/ps3/BD_Remote_Control
+- Remote key codes: https://kodi.wiki/view/Archive:Set_up_PS3_BD_Remote
+- Sony registration: https://manuals.playstation.net/document/en/ps3/current/settings/bdremotecontrol.html
+- Logitech BD registration: https://support.logi.com/hc/en-ca/articles/360023219614-Pairing-your-Logitech-Harmony-Adapter-for-PS3-to-your-PLAYSTATION-3
+- Espressif ESP-IDF: https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/bluetooth/controller_vhci.html
+
+Project license: GPL-3.0-only, see LICENSE.
+SDK dependencies: see THIRD_PARTY_NOTICES.txt and dependencies.lock.
+Independent project; not affiliated with or endorsed by Sony.
